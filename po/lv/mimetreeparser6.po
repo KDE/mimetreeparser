@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 09:43+0000\n"
+"POT-Creation-Date: 2026-11-28 15:41+0000\n"
 "PO-Revision-Date: 2025-08-21 13:13+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -258,7 +258,7 @@ msgid "Section %1"
 msgstr ""
 
 #: quick/qml/itinerary/EventReservationComponent.qml:99
-#: quick/qml/itinerary/JourneyReservationComponent.qml:157
+#: quick/qml/itinerary/JourneyReservationComponent.qml:172
 #, kde-format
 msgctxt "@label"
 msgid "Seat %1"
@@ -303,37 +303,61 @@ msgctxt "@action:button"
 msgid "Import…"
 msgstr ""
 
-#: quick/qml/itinerary/JourneyReservationComponent.qml:106
-#, kde-format
-msgctxt "@label"
-msgid "Platform %1"
-msgstr ""
-
-#: quick/qml/itinerary/JourneyReservationComponent.qml:107
+#: quick/qml/itinerary/JourneyReservationComponent.qml:108
 #, kde-format
 msgctxt "@label"
 msgid "Terminal %1"
 msgstr ""
 
-#: quick/qml/itinerary/JourneyReservationComponent.qml:119
+#: quick/qml/itinerary/JourneyReservationComponent.qml:112
+#, kde-format
+msgctxt "@label boat platform"
+msgid "Platform %1"
+msgstr ""
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:114
+#, kde-format
+msgctxt "@label bus platform"
+msgid "Platform %1"
+msgstr ""
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:116
+#, kde-format
+msgctxt "@label airport platform"
+msgid "Platform %1"
+msgstr ""
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:118
+#, kde-format
+msgctxt "@label train platform"
+msgid "Platform %1"
+msgstr ""
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:120
+#, kde-format
+msgctxt "@label generic platform"
+msgid "Platform %1"
+msgstr ""
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:134
 #, kde-format
 msgctxt "@label"
 msgid "Departure"
 msgstr ""
 
-#: quick/qml/itinerary/JourneyReservationComponent.qml:132
+#: quick/qml/itinerary/JourneyReservationComponent.qml:147
 #, kde-format
 msgctxt "@label"
 msgid "Arrival"
 msgstr ""
 
-#: quick/qml/itinerary/JourneyReservationComponent.qml:143
+#: quick/qml/itinerary/JourneyReservationComponent.qml:158
 #, kde-format
-msgctxt "@label"
+msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
 msgstr ""
 
-#: quick/qml/itinerary/JourneyReservationComponent.qml:153
+#: quick/qml/itinerary/JourneyReservationComponent.qml:168
 #, kde-format
 msgctxt "@label"
 msgid "Coach %1"
