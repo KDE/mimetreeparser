@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 15:41+0000\n"
-"PO-Revision-Date: 2026-11-04 10:56+0100\n"
+"PO-Revision-Date: 2026-11-30 13:54+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -305,41 +305,31 @@ msgid "Terminal %1"
 msgstr "Terminal %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:112
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label boat platform"
 msgid "Platform %1"
 msgstr "Peron %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label bus platform"
 msgid "Platform %1"
 msgstr "Peron %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label airport platform"
 msgid "Platform %1"
 msgstr "Peron %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label train platform"
 msgid "Platform %1"
 msgstr "Peron %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:120
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label generic platform"
 msgid "Platform %1"
 msgstr "Peron %1"
@@ -357,9 +347,7 @@ msgid "Arrival"
 msgstr "Prihod"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Boarding: %1"
+#, kde-format
 msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
 msgstr "Vkrcavanje: %1"
