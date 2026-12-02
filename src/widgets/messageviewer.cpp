@@ -342,7 +342,8 @@ void MessageViewer::Private::recursiveBuildViewer(PartModel *parts,
 
             encapsulatedLayout->addWidget(header);
 
-            recursiveBuildViewer(parts, encapsulatedLayout, idx, containerStack);
+            QList<MessageWidgetContainer *> nestedStack;
+            recursiveBuildViewer(parts, encapsulatedLayout, idx, nestedStack);
 
             container->innerLayout()->addWidget(groupBox);
 
