@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 15:41+0000\n"
+"POT-Creation-Date: 2026-12-02 07:15+0000\n"
 "PO-Revision-Date: 2026-11-05 13:44+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -577,7 +577,7 @@ msgstr "אין נושא"
 msgid "From:"
 msgstr "מאת:"
 
-#: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:399
+#: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:400
 #, kde-format
 msgctxt "@info:status missing 'From:', i.e. an unknown author"
 msgid "Unknown"
@@ -588,37 +588,37 @@ msgstr "לא ידוע"
 msgid "Date:"
 msgstr "תאריך:"
 
-#: widgets/messageviewer.cpp:394
+#: widgets/messageviewer.cpp:395
 #, kde-format
 msgid "&Subject:"
 msgstr "&נושא:"
 
-#: widgets/messageviewer.cpp:397 widgets/messageviewer.cpp:399
+#: widgets/messageviewer.cpp:398 widgets/messageviewer.cpp:400
 #, kde-format
 msgid "&From:"
 msgstr "מ&את:"
 
-#: widgets/messageviewer.cpp:402
+#: widgets/messageviewer.cpp:403
 #, kde-format
 msgid "&Sender:"
 msgstr "מו&ען:"
 
-#: widgets/messageviewer.cpp:405
+#: widgets/messageviewer.cpp:406
 #, kde-format
 msgid "&To:"
 msgstr "&אל:"
 
-#: widgets/messageviewer.cpp:408
+#: widgets/messageviewer.cpp:409
 #, kde-format
 msgid "&CC:"
 msgstr "&עותק:"
 
-#: widgets/messageviewer.cpp:411
+#: widgets/messageviewer.cpp:412
 #, kde-format
 msgid "&BCC:"
 msgstr "עותק &סמוי:"
 
-#: widgets/messageviewer.cpp:414
+#: widgets/messageviewer.cpp:415
 #, kde-format
 msgid "&Date:"
 msgstr "&תאריך:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 15:41+0000\n"
+"POT-Creation-Date: 2026-12-02 07:15+0000\n"
 "PO-Revision-Date: 2026-11-29 05:44-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -561,7 +561,7 @@ msgstr "Sem assunto"
 msgid "From:"
 msgstr "De:"
 
-#: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:399
+#: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:400
 #, kde-format
 msgctxt "@info:status missing 'From:', i.e. an unknown author"
 msgid "Unknown"
@@ -572,37 +572,37 @@ msgstr "Desconhecido"
 msgid "Date:"
 msgstr "Data:"
 
-#: widgets/messageviewer.cpp:394
+#: widgets/messageviewer.cpp:395
 #, kde-format
 msgid "&Subject:"
 msgstr "&Assunto:"
 
-#: widgets/messageviewer.cpp:397 widgets/messageviewer.cpp:399
+#: widgets/messageviewer.cpp:398 widgets/messageviewer.cpp:400
 #, kde-format
 msgid "&From:"
 msgstr "&De:"
 
-#: widgets/messageviewer.cpp:402
+#: widgets/messageviewer.cpp:403
 #, kde-format
 msgid "&Sender:"
 msgstr "&Remetente:"
 
-#: widgets/messageviewer.cpp:405
+#: widgets/messageviewer.cpp:406
 #, kde-format
 msgid "&To:"
 msgstr "&Para:"
 
-#: widgets/messageviewer.cpp:408
+#: widgets/messageviewer.cpp:409
 #, kde-format
 msgid "&CC:"
 msgstr "&Cc:"
 
-#: widgets/messageviewer.cpp:411
+#: widgets/messageviewer.cpp:412
 #, kde-format
 msgid "&BCC:"
 msgstr "&Cco:"
 
-#: widgets/messageviewer.cpp:414
+#: widgets/messageviewer.cpp:415
 #, kde-format
 msgid "&Date:"
 msgstr "&Data:"
