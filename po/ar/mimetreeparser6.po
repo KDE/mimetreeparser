@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 07:15+0000\n"
-"PO-Revision-Date: 2026-11-05 09:14+0400\n"
+"PO-Revision-Date: 2026-12-03 10:13+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -309,47 +309,37 @@ msgstr "استورد…"
 #, kde-format
 msgctxt "@label"
 msgid "Terminal %1"
-msgstr "المحطة %1"
+msgstr "مبنى الركاب %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:112
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label boat platform"
 msgid "Platform %1"
-msgstr "المنصّة %1"
+msgstr "الرصيف %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label bus platform"
 msgid "Platform %1"
-msgstr "المنصّة %1"
+msgstr "الموقف %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label airport platform"
 msgid "Platform %1"
-msgstr "المنصّة %1"
+msgstr "البوابة %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label train platform"
 msgid "Platform %1"
-msgstr "المنصّة %1"
+msgstr "الرصيف %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:120
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label generic platform"
 msgid "Platform %1"
-msgstr "المنصّة %1"
+msgstr "الرصيف %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:134
 #, kde-format
@@ -364,12 +354,10 @@ msgid "Arrival"
 msgstr "الوصول"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Boarding: %1"
+#, kde-format
 msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
-msgstr "الرّكوب: %1"
+msgstr "الصعود: %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:168
 #, kde-format

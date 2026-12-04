@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 07:15+0000\n"
-"PO-Revision-Date: 2026-11-04 04:04+0100\n"
+"PO-Revision-Date: 2026-12-03 05:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -297,41 +297,31 @@ msgid "Terminal %1"
 msgstr "ტერმინალი %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:112
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label boat platform"
 msgid "Platform %1"
 msgstr "პლატფორმა %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label bus platform"
 msgid "Platform %1"
 msgstr "პლატფორმა %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label airport platform"
 msgid "Platform %1"
 msgstr "პლატფორმა %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label train platform"
 msgid "Platform %1"
 msgstr "პლატფორმა %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:120
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label generic platform"
 msgid "Platform %1"
 msgstr "პლატფორმა %1"
@@ -349,12 +339,10 @@ msgid "Arrival"
 msgstr "ჩამოსვლა"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Boarding: %1"
+#, kde-format
 msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
-msgstr "ბორდინგი: %1"
+msgstr "ჩაჯდომა: %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:168
 #, kde-format
