@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-06 00:53+0000\n"
+"POT-Creation-Date: 2026-12-07 15:16+0000\n"
 "PO-Revision-Date: 2026-11-21 19:55+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -106,30 +106,30 @@ msgctxt "template for an unknown filename. %1 is an index, %2 is an extension"
 msgid "unnamed_%1.%2"
 msgstr "sense_nom_%1.%2"
 
-#: core/messagepart.cpp:613 core/messagepart.cpp:629 core/messagepart.cpp:731
+#: core/messagepart.cpp:614 core/messagepart.cpp:630 core/messagepart.cpp:732
 #, kde-format
 msgctxt "@info:status"
 msgid "Wrong Crypto Plug-In."
 msgstr "Connector criptogràfic erroni."
 
-#: core/messagepart.cpp:872
+#: core/messagepart.cpp:873
 #, kde-format
 msgid "No appropriate crypto plug-in was found."
 msgstr "No s'ha trobat cap connector criptogràfic apropiat."
 
-#: core/messagepart.cpp:874
+#: core/messagepart.cpp:875
 #, kde-format
 msgctxt "@info:status"
 msgid "Decryption was canceled"
 msgstr "S'ha cancel·lat la desencriptació"
 
-#: core/messagepart.cpp:876
+#: core/messagepart.cpp:877
 #, kde-format
 msgctxt "@info:status"
 msgid "Wrong passphrase"
 msgstr "Frase de pas incorrecta"
 
-#: core/messagepart.cpp:878
+#: core/messagepart.cpp:879
 #, kde-format
 msgid ""
 "This message cannot be decrypted because you do not have a matching secret "
@@ -138,48 +138,48 @@ msgstr ""
 "Este missatge no s'ha pogut desencriptar perquè no teniu cap clau secreta "
 "que coincidisca."
 
-#: core/messagepart.cpp:881
+#: core/messagepart.cpp:882
 #, kde-format
 msgid "Crypto plug-in \"%1\" could not decrypt the data."
 msgstr "El connector criptogràfic «%1» no pot desencriptar les dades."
 
-#: core/messagepart.cpp:882
+#: core/messagepart.cpp:883
 #, kde-format
 msgid "Error: %1"
 msgstr "S'ha produït un error: %1"
 
-#: core/partmodel.cpp:350
+#: core/partmodel.cpp:347
 #, kde-format
 msgctxt "@info:status"
 msgid "Signature is broken"
 msgstr "La signatura està trencada"
 
-#: core/partmodel.cpp:388
+#: core/partmodel.cpp:385
 #, kde-format
 msgctxt "@info What can be done: Some guidance"
 msgid "What can be done: %1"
 msgstr "Què es pot fer: %1"
 
-#: core/partmodel.cpp:533
+#: core/partmodel.cpp:530
 #, kde-format
 msgctxt "@info"
 msgid "This message is encrypted (%1)."
 msgstr "Este missatge està encriptat (%1)."
 
-#: core/partmodel.cpp:536
+#: core/partmodel.cpp:533
 #, kde-format
 msgctxt ""
 "@info %1 names the compliance in adjective form (e.g. 'VS-NfD compliant')"
 msgid "This message is encrypted, but the encryption is not %1."
 msgstr "Este missatge està encriptat, però l'encriptació no és %1."
 
-#: core/partmodel.cpp:540
+#: core/partmodel.cpp:537
 #, kde-format
 msgctxt "@info"
 msgid "This message is encrypted."
 msgstr "Este missatge està encriptat."
 
-#: core/partmodel.cpp:547
+#: core/partmodel.cpp:544
 #, kde-format
 msgctxt "@info:status"
 msgid "The message is encrypted for the following recipient:"
