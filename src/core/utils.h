@@ -21,10 +21,14 @@ namespace MimeTreeParser::Core
 {
 [[nodiscard]] KMime::Content *findTypeInDirectChildren(KMime::Content *content, const QByteArray &mimeType);
 
-/// Convert a list of recipients to an html list
+/*!
+ * Convert a list of recipients to an html list
+ */
 [[nodiscard]] MIMETREEPARSER_CORE_EXPORT QString
 decryptRecipientsToHtml(const std::vector<std::pair<GpgME::DecryptionResult::Recipient, GpgME::Key>> &recipients, const QGpgME::Protocol *cryptoProto);
 
-/// Convert a DN to a more compact display name (usually just Common name + organization name)
+/*!
+ * Convert a DN to a more compact display name (usually just Common name + organization name)
+ */
 [[nodiscard]] MIMETREEPARSER_CORE_EXPORT QString dnToDisplayName(const QGpgME::DN &dn);
 }
