@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 07:15+0000\n"
+"POT-Creation-Date: 2026-12-07 15:16+0000\n"
 "PO-Revision-Date: 2025-05-16 11:26+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -106,24 +106,24 @@ msgctxt "template for an unknown filename. %1 is an index, %2 is an extension"
 msgid "unnamed_%1.%2"
 msgstr "sen nome"
 
-#: core/messagepart.cpp:613 core/messagepart.cpp:629 core/messagepart.cpp:731
+#: core/messagepart.cpp:614 core/messagepart.cpp:630 core/messagepart.cpp:732
 #, kde-format
 msgctxt "@info:status"
 msgid "Wrong Crypto Plug-In."
 msgstr "O complemento criptográfico é incorrecto."
 
-#: core/messagepart.cpp:872
+#: core/messagepart.cpp:873
 #, kde-format
 msgid "No appropriate crypto plug-in was found."
 msgstr "Non se atopou ningún complemento criptográfico axeitado."
 
-#: core/messagepart.cpp:874
+#: core/messagepart.cpp:875
 #, kde-format
 msgctxt "@info:status"
 msgid "Decryption was canceled"
 msgstr ""
 
-#: core/messagepart.cpp:876
+#: core/messagepart.cpp:877
 #, fuzzy, kde-format
 #| msgctxt "@info:status"
 #| msgid "Wrong passphrase."
@@ -131,7 +131,7 @@ msgctxt "@info:status"
 msgid "Wrong passphrase"
 msgstr "A frase de paso é incorrecta."
 
-#: core/messagepart.cpp:878
+#: core/messagepart.cpp:879
 #, fuzzy, kde-format
 #| msgid "This message is encrypted but you don't have a matching secret key."
 msgid ""
@@ -139,36 +139,36 @@ msgid ""
 "key."
 msgstr "A mensaxe está cifrada pero non ten a chave secreta correspondente."
 
-#: core/messagepart.cpp:881
+#: core/messagepart.cpp:882
 #, kde-format
 msgid "Crypto plug-in \"%1\" could not decrypt the data."
 msgstr "O complemento criptográfico «%1» non puido descifrar os datos."
 
-#: core/messagepart.cpp:882
+#: core/messagepart.cpp:883
 #, kde-format
 msgid "Error: %1"
 msgstr "Erro: %1"
 
-#: core/partmodel.cpp:350
+#: core/partmodel.cpp:347
 #, kde-format
 msgctxt "@info:status"
 msgid "Signature is broken"
 msgstr ""
 
-#: core/partmodel.cpp:388
+#: core/partmodel.cpp:385
 #, kde-format
 msgctxt "@info What can be done: Some guidance"
 msgid "What can be done: %1"
 msgstr ""
 
-#: core/partmodel.cpp:533
+#: core/partmodel.cpp:530
 #, fuzzy, kde-format
 #| msgid "This message is encrypted."
 msgctxt "@info"
 msgid "This message is encrypted (%1)."
 msgstr "A mensaxe está cifrada."
 
-#: core/partmodel.cpp:536
+#: core/partmodel.cpp:533
 #, fuzzy, kde-format
 #| msgid "This message is encrypted to the certificate: %1"
 msgctxt ""
@@ -176,14 +176,14 @@ msgctxt ""
 msgid "This message is encrypted, but the encryption is not %1."
 msgstr "A mensaxe está cifrada para o certificado: %1"
 
-#: core/partmodel.cpp:540
+#: core/partmodel.cpp:537
 #, fuzzy, kde-format
 #| msgid "This message is encrypted."
 msgctxt "@info"
 msgid "This message is encrypted."
 msgstr "A mensaxe está cifrada."
 
-#: core/partmodel.cpp:547
+#: core/partmodel.cpp:544
 #, kde-format
 msgctxt "@info:status"
 msgid "The message is encrypted for the following recipient:"
