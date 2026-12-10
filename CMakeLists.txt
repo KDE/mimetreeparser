@@ -154,7 +154,6 @@ if(Qt6Quick_FOUND)
         set(DBUS_LIB Qt6::DBus)
     endif()
     find_package(KF6KIO ${KF_MIN_VERSION} CONFIG REQUIRED)
-    find_package(KF6Service ${KF_MIN_VERSION} CONFIG REQUIRED)
 
     find_package(KF6Kirigami ${KF_MIN_VERSION} CONFIG)
     set_package_properties(

@@ -18,10 +18,8 @@ target_link_libraries(
         Qt::Quick
         Qt::Widgets
         Qt::Qml
-        Qt::Gui
         KF6::I18n
         KPim6::MimeTreeParserCore
-        KPim6::Mbox
         Gpgmepp
         KF6::I18nQml
 )

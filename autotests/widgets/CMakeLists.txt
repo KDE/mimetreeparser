@@ -24,6 +24,5 @@ target_link_libraries(
         Qt::Test
         KPim6::MimeTreeParserWidgets
         KPim6::MimeTreeParserCore
-        KF6::WidgetsAddons
         Gpgmepp
 )
