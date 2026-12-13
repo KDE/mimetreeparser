@@ -298,41 +298,31 @@ msgid "Terminal %1"
 msgstr "Terminál %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:112
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label boat platform"
 msgid "Platform %1"
 msgstr "Nástupište %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:114
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label bus platform"
 msgid "Platform %1"
 msgstr "Nástupište %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label airport platform"
 msgid "Platform %1"
 msgstr "Nástupište %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label train platform"
 msgid "Platform %1"
 msgstr "Nástupište %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:120
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Platform %1"
+#, kde-format
 msgctxt "@label generic platform"
 msgid "Platform %1"
 msgstr "Nástupište %1"
@@ -350,9 +340,7 @@ msgid "Arrival"
 msgstr "Príchod"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Boarding: %1"
+#, kde-format
 msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
 msgstr "Nástup: %1"
