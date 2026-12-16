@@ -135,6 +135,7 @@ public:
         // then the textLabel's text.
         setFocusProxy(&mSummaryLabel);
         connect(&mSummaryLabel, &QLabel::linkActivated, this, &CryptoStatusBox::linkActivated);
+        mDetailsLabel.setTextFormat(Qt::RichText);
         mDetailsLabel.setWordWrap(true);
         mDetailsLabel.setTextInteractionFlags(Qt::TextBrowserInteraction | Qt::TextSelectableByKeyboard);
         mDetailsLabel.setObjectName("DetailsLabel");
