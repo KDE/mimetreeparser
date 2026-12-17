@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 15:16+0000\n"
+"POT-Creation-Date: 2026-12-16 07:03+0000\n"
 "PO-Revision-Date: 2026-11-05 18:53+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -457,31 +457,31 @@ msgctxt "@info"
 msgid "sent by %1 on %2"
 msgstr "envoyé par %1 vers %2"
 
-#: widgets/messagecontainerwidget.cpp:166
+#: widgets/messagecontainerwidget.cpp:167
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto errors"
 msgstr "Erreurs de chiffrement"
 
-#: widgets/messagecontainerwidget.cpp:169
+#: widgets/messagecontainerwidget.cpp:170
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary and warnings"
 msgstr "Résumé et avertissements sur le chiffrement"
 
-#: widgets/messagecontainerwidget.cpp:172
+#: widgets/messagecontainerwidget.cpp:173
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary"
 msgstr "Résumé sur le chiffrement"
 
-#: widgets/messagecontainerwidget.cpp:185
+#: widgets/messagecontainerwidget.cpp:186
 #, kde-format
 msgctxt "@button"
 msgid "Show Details"
 msgstr "Afficher les détails"
 
-#: widgets/messagecontainerwidget.cpp:188
+#: widgets/messagecontainerwidget.cpp:189
 #, kde-format
 msgctxt "@button"
 msgid "Hide Details"

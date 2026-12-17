@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 15:16+0000\n"
+"POT-Creation-Date: 2026-12-16 07:03+0000\n"
 "PO-Revision-Date: 2026-12-03 05:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -444,31 +444,31 @@ msgctxt "@info"
 msgid "sent by %1 on %2"
 msgstr "გაგზავნილია %1-ის მიერ. თარიღი %2"
 
-#: widgets/messagecontainerwidget.cpp:166
+#: widgets/messagecontainerwidget.cpp:167
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto errors"
 msgstr "კრიპტოს შეცდომები"
 
-#: widgets/messagecontainerwidget.cpp:169
+#: widgets/messagecontainerwidget.cpp:170
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary and warnings"
 msgstr "კრიპტოს შეჯამება და გაფრთხილებები"
 
-#: widgets/messagecontainerwidget.cpp:172
+#: widgets/messagecontainerwidget.cpp:173
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary"
 msgstr "კრიპტოს შეჯამება"
 
-#: widgets/messagecontainerwidget.cpp:185
+#: widgets/messagecontainerwidget.cpp:186
 #, kde-format
 msgctxt "@button"
 msgid "Show Details"
 msgstr "დეტალების ჩვენება"
 
-#: widgets/messagecontainerwidget.cpp:188
+#: widgets/messagecontainerwidget.cpp:189
 #, kde-format
 msgctxt "@button"
 msgid "Hide Details"
