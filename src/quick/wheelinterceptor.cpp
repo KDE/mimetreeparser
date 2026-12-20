@@ -124,3 +124,5 @@ bool WheelInterceptor::eventFilter(QObject *obj, QEvent *event)
     }
     return true;
 }
+
+#include "moc_wheelinterceptor.cpp"

@@ -322,3 +322,5 @@ void MessageWidgetContainer::createLayout(const QModelIndex &idx)
 }
 
 #include "messagecontainerwidget.moc"
+
+#include "moc_messagecontainerwidget_p.cpp"
