@@ -127,6 +127,7 @@ public:
     CryptoStatusBox(const GenericInfo &info, QWidget *parent)
         : QWidget(parent)
     {
+        mSummaryLabel.setTextFormat(Qt::RichText);
         mSummaryLabel.setWordWrap(true);
         mSummaryLabel.setTextInteractionFlags(Qt::TextBrowserInteraction | Qt::TextSelectableByKeyboard);
         mSummaryLabel.setObjectName("SummaryLabel");
@@ -135,6 +136,7 @@ public:
         // then the textLabel's text.
         setFocusProxy(&mSummaryLabel);
         connect(&mSummaryLabel, &QLabel::linkActivated, this, &CryptoStatusBox::linkActivated);
+
         mDetailsLabel.setTextFormat(Qt::RichText);
         mDetailsLabel.setWordWrap(true);
         mDetailsLabel.setTextInteractionFlags(Qt::TextBrowserInteraction | Qt::TextSelectableByKeyboard);

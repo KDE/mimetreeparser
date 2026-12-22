@@ -222,6 +222,18 @@ public:
     }
 };
 
+class HeaderPlaceholder : public HeaderLabel
+{
+public:
+    explicit HeaderPlaceholder(const QString &content)
+        : HeaderLabel(content)
+    {
+        QFont f = font();
+        f.setItalic(true);
+        setFont(f);
+    }
+};
+
 QString MessageViewer::subject() const
 {
     return d->parser ? d->parser->subject() : QString{};
@@ -277,6 +289,8 @@ void MessageViewer::Private::recursiveBuildViewer(PartModel *parts,
         case PartModel::Types::Plain: {
             auto label = new QLabel(content);
             label->setTextInteractionFlags(Qt::TextBrowserInteraction);
+            // the message is "plain" text, but we added formatting, e.g. for signature and links
+            label->setTextFormat(Qt::RichText);
             label->setOpenExternalLinks(true);
             label->setWordWrap(true);
             if (fixedFont) {
@@ -326,15 +340,14 @@ void MessageViewer::Private::recursiveBuildViewer(PartModel *parts,
             const auto encapsulated = part.dynamicCast<const EncapsulatedRfc822MessagePart>();
             Q_ASSERT(encapsulated);
             if (const auto subject = encapsulated->subject(); subject.isEmpty()) {
-                headerLayout->addRow(i18n("Subject:"), new QLabel(u"<i>"_s + i18nc("Email has no subject", "No subject") + u"</i>"_s));
+                headerLayout->addRow(i18n("Subject:"), new HeaderPlaceholder(i18nc("Email has no subject", "No subject")));
             } else {
                 headerLayout->addRow(i18n("Subject:"), new HeaderLabel(subject));
             }
             const auto from = idx.data(PartModel::SenderRole).toString();
             const auto date = idx.data(PartModel::DateRole).toDateTime();
             if (from.isEmpty()) {
-                headerLayout->addRow(i18n("From:"),
-                                     new QLabel(u"<i>"_s + i18nc("@info:status missing 'From:', i.e. an unknown author", "Unknown") + u"</i>"_s));
+                headerLayout->addRow(i18n("From:"), new HeaderPlaceholder(i18nc("@info:status missing 'From:', i.e. an unknown author", "Unknown")));
             } else {
                 headerLayout->addRow(i18n("From:"), new HeaderLabel(from));
             }
@@ -390,14 +403,14 @@ void MessageViewer::setMessage(const std::shared_ptr<KMime::Message> &message)
     }
     if (d->parser) {
         if (!d->parser->subject().isEmpty()) {
-            const auto label = new QLabel(d->parser->subject());
-            label->setTextFormat(Qt::PlainText);
-            d->formLayout->addRow(i18n("&Subject:"), label);
+            d->formLayout->addRow(i18n("&Subject:"), new HeaderLabel(d->parser->subject()));
+        } else {
+            d->formLayout->addRow(i18n("&Subject:"), new HeaderPlaceholder(i18nc("Email has no subject", "No subject")));
         }
         if (!d->parser->from().isEmpty()) {
             d->formLayout->addRow(i18n("&From:"), new HeaderLabel(d->parser->from()));
         } else {
-            d->formLayout->addRow(i18n("&From:"), new QLabel(u"<i>"_s + i18nc("@info:status missing 'From:', i.e. an unknown author", "Unknown") + u"</i>"_s));
+            d->formLayout->addRow(i18n("&From:"), new HeaderPlaceholder(i18nc("@info:status missing 'From:', i.e. an unknown author", "Unknown")));
         }
         if (!d->parser->sender().isEmpty() && d->parser->from() != d->parser->sender()) {
             d->formLayout->addRow(i18n("&Sender:"), new HeaderLabel(d->parser->sender()));
