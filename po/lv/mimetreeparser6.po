@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mimetreeparser package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 07:03+0000\n"
-"PO-Revision-Date: 2025-08-21 13:13+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -78,16 +79,16 @@ msgid "one certificate imported"
 msgid_plural "%1 certificates imported"
 msgstr[0] "importēts %1 sertifikāts"
 msgstr[1] "importēti %1 sertifikāti"
-msgstr[2] "importēts %1 sertifikātu"
+msgstr[2] "importēti %1 sertifikātu"
 
 #: core/attachmentmodel.cpp:390
 #, kde-format
 msgctxt "@info"
 msgid "one certificate was already imported"
 msgid_plural "%1 certificates were already imported"
-msgstr[0] "%1 sertifikāts ir jau importēts"
-msgstr[1] "%1 sertifikāti ir jau importēti"
-msgstr[2] "%1 sertifikātu ir jau importēts"
+msgstr[0] "%1 sertifikāts jau bija importēts"
+msgstr[1] "%1 sertifikāti jau bija importēti"
+msgstr[2] "%1 sertifikātu jau bija importēti"
 
 #: core/messageparser.cpp:49
 #, kde-format
@@ -102,12 +103,10 @@ msgid ", "
 msgstr ", "
 
 #: core/messagepart.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "Fallback when file has no name"
-#| msgid "unnamed"
+#, kde-format
 msgctxt "template for an unknown filename. %1 is an index, %2 is an extension"
 msgid "unnamed_%1.%2"
-msgstr "nenosaukts"
+msgstr "nenosaukts_%1.%2"
 
 #: core/messagepart.cpp:614 core/messagepart.cpp:630 core/messagepart.cpp:732
 #, kde-format
@@ -124,23 +123,20 @@ msgstr "Nav atrasts piemērots šifrēšanas spraudnis."
 #, kde-format
 msgctxt "@info:status"
 msgid "Decryption was canceled"
-msgstr ""
+msgstr "Atšifrēšana ir atcelta"
 
 #: core/messagepart.cpp:877
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Wrong passphrase."
+#, kde-format
 msgctxt "@info:status"
 msgid "Wrong passphrase"
-msgstr "Nepareiza parole."
+msgstr "Nepareiza ieejas frāze"
 
 #: core/messagepart.cpp:879
-#, fuzzy, kde-format
-#| msgid "This message is encrypted but you don't have a matching secret key."
+#, kde-format
 msgid ""
 "This message cannot be decrypted because you do not have a matching secret "
 "key."
-msgstr "Šī vēstule ir šifrēta, bet tai nav atbilstošas slepenās atslēgas."
+msgstr "Šo vēstuli nevar atšifrēt, jo jums nav atbilstošas slepenās atslēgas."
 
 #: core/messagepart.cpp:882
 #, kde-format
@@ -156,32 +152,29 @@ msgstr "Kļūda: %1"
 #, kde-format
 msgctxt "@info:status"
 msgid "Signature is broken"
-msgstr ""
+msgstr "Paraksts ir bojāts"
 
 #: core/partmodel.cpp:385
 #, kde-format
 msgctxt "@info What can be done: Some guidance"
 msgid "What can be done: %1"
-msgstr ""
+msgstr "Ko var darīt: %1"
 
 #: core/partmodel.cpp:530
-#, fuzzy, kde-format
-#| msgid "This message is encrypted."
+#, kde-format
 msgctxt "@info"
 msgid "This message is encrypted (%1)."
-msgstr "Šī vēstule ir šifrēta."
+msgstr "Šī vēstule ir šifrēta (%1)."
 
 #: core/partmodel.cpp:533
-#, fuzzy, kde-format
-#| msgid "This message is encrypted but you don't have a matching secret key."
+#, kde-format
 msgctxt ""
 "@info %1 names the compliance in adjective form (e.g. 'VS-NfD compliant')"
 msgid "This message is encrypted, but the encryption is not %1."
-msgstr "Šī vēstule ir šifrēta, bet tai nav atbilstošas slepenās atslēgas."
+msgstr "Šī vēstule ir šifrēta, bet šifrējums nav %1."
 
 #: core/partmodel.cpp:537
-#, fuzzy, kde-format
-#| msgid "This message is encrypted."
+#, kde-format
 msgctxt "@info"
 msgid "This message is encrypted."
 msgstr "Šī vēstule ir šifrēta."
@@ -216,164 +209,162 @@ msgstr " — "
 #, kde-format
 msgctxt "@title:group"
 msgid "Train"
-msgstr ""
+msgstr "Vilciens"
 
 #: quick/itinerarymodel.cpp:146
 #, kde-format
 msgctxt "@title:group"
 msgid "Bus"
-msgstr ""
+msgstr "Autobuss"
 
 #: quick/itinerarymodel.cpp:150
 #, kde-format
 msgctxt "@title:group"
 msgid "Ferry"
-msgstr ""
+msgstr "Prāmis"
 
 #: quick/qml/itinerary/EventReservationComponent.qml:22
 #, kde-format
 msgctxt "@label"
 msgid "Starts"
-msgstr ""
+msgstr "Sākas"
 
 #: quick/qml/itinerary/EventReservationComponent.qml:55
 #, kde-format
 msgctxt "@label"
 msgid "Ends"
-msgstr ""
+msgstr "Beidzas"
 
 #: quick/qml/itinerary/EventReservationComponent.qml:83
 #: quick/qml/itinerary/HotelReservationComponent.qml:85
-#, fuzzy, kde-format
-#| msgctxt "to open"
-#| msgid "Open"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open Map"
-msgstr "Atvērt"
+msgstr "Atvērt karti"
 
 #: quick/qml/itinerary/EventReservationComponent.qml:95
 #, kde-format
 msgctxt "@label"
 msgid "Section %1"
-msgstr ""
+msgstr "%1. sekcija"
 
 #: quick/qml/itinerary/EventReservationComponent.qml:99
 #: quick/qml/itinerary/JourneyReservationComponent.qml:172
 #, kde-format
 msgctxt "@label"
 msgid "Seat %1"
-msgstr ""
+msgstr "%1. sēdvieta"
 
 #: quick/qml/itinerary/FoodReservationComponent.qml:8
 #, kde-format
 msgctxt "@label"
 msgid "Reservation"
-msgstr ""
+msgstr "Rezervācija"
 
 #: quick/qml/itinerary/HotelReservationComponent.qml:26
 #: quick/qml/itinerary/HotelReservationComponent.qml:27
 #, kde-format
 msgid "%1 night"
 msgid_plural "%1 nights"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 nakts"
+msgstr[1] "%1 naktis"
+msgstr[2] "%1 nakšu"
 
 #: quick/qml/itinerary/HotelReservationComponent.qml:26
 #, kde-format
 msgctxt "location and duration of a stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: quick/qml/itinerary/HotelReservationComponent.qml:44
 #, kde-format
 msgctxt "@label"
 msgid "Check-in"
-msgstr ""
+msgstr "Reģistrēšanās"
 
 #: quick/qml/itinerary/HotelReservationComponent.qml:57
 #, kde-format
 msgctxt "@label"
 msgid "Check-out"
-msgstr ""
+msgstr "Izrakstīšanās"
 
 #: quick/qml/itinerary/ItineraryReservationComponent.qml:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Import…"
-msgstr ""
+msgstr "Importēt…"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:108
 #, kde-format
 msgctxt "@label"
 msgid "Terminal %1"
-msgstr ""
+msgstr "%1. terminālis"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:112
 #, kde-format
 msgctxt "@label boat platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. piestātne"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:114
 #, kde-format
 msgctxt "@label bus platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. platforma"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
 #, kde-format
 msgctxt "@label airport platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. izeja"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
 msgctxt "@label train platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. ceļš"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:120
 #, kde-format
 msgctxt "@label generic platform"
 msgid "Platform %1"
-msgstr ""
+msgstr "%1. platforma"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:134
 #, kde-format
 msgctxt "@label"
 msgid "Departure"
-msgstr ""
+msgstr "Atiešana"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:147
 #, kde-format
 msgctxt "@label"
 msgid "Arrival"
-msgstr ""
+msgstr "Pienākšana"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:158
 #, kde-format
 msgctxt "@label flight boarding time"
 msgid "Boarding: %1"
-msgstr ""
+msgstr "Iekāpšana: %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:168
 #, kde-format
 msgctxt "@label"
 msgid "Coach %1"
-msgstr ""
+msgstr "%1. vagons"
 
 #: quick/qml/itinerary/TripMenu.qml:34
 #, kde-format
 msgctxt "@action"
 msgid "Send to KDE Itinerary"
-msgstr ""
+msgstr "Sūtīt uz KDE „Itinerary“"
 
 #: quick/qml/itinerary/TripMenu.qml:49
 #, kde-format
 msgctxt "@action"
 msgid "Send to %1"
-msgstr ""
+msgstr "Sūtīt uz %1"
 
 #: quick/qml/MailViewer.qml:43
 #, kde-format
@@ -397,7 +388,7 @@ msgstr "No:"
 #, kde-format
 msgctxt "@label"
 msgid "Sender:"
-msgstr "Nosūtītājs:"
+msgstr "Sūtītājs:"
 
 #: quick/qml/MailViewer.qml:133
 #, kde-format
@@ -444,7 +435,7 @@ msgstr "Aizvērt"
 #: quick/qml/private/ErrorPart.qml:26
 #, kde-format
 msgid "An error occurred: %1"
-msgstr "Programma saskārās ar kļūdu: %1"
+msgstr "Radās kļūda: %1"
 
 #: quick/qml/private/ICalPart.qml:27
 #, kde-format
@@ -455,39 +446,37 @@ msgstr "Šī vēstule satur uzaicinājumu"
 #, kde-format
 msgctxt "@info"
 msgid "sent by %1 on %2"
-msgstr "%2 nosūtīja %1"
+msgstr "nosūtīja %1, %2"
 
 #: widgets/messagecontainerwidget.cpp:167
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto errors"
-msgstr ""
+msgstr "Šifrēšanas kļūdas"
 
 #: widgets/messagecontainerwidget.cpp:170
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary and warnings"
-msgstr ""
+msgstr "Šifrēšanas kopsavilkums un brīdinājumi"
 
 #: widgets/messagecontainerwidget.cpp:173
 #, kde-format
 msgctxt "accessible name"
 msgid "Crypto summary"
-msgstr ""
+msgstr "Šifrēšanas kopsavilkums"
 
 #: widgets/messagecontainerwidget.cpp:186
-#, fuzzy, kde-format
-#| msgid "&Details:"
+#, kde-format
 msgctxt "@button"
 msgid "Show Details"
-msgstr "&Informācija:"
+msgstr "Rādīt sīkāku informāciju"
 
 #: widgets/messagecontainerwidget.cpp:189
-#, fuzzy, kde-format
-#| msgid "&Details:"
+#, kde-format
 msgctxt "@button"
 msgid "Hide Details"
-msgstr "&Informācija:"
+msgstr "Slēpt sīkāku informāciju"
 
 #: widgets/messageviewer.cpp:88
 #, kde-format
@@ -544,14 +533,13 @@ msgstr "&Beigu datums:"
 #: widgets/messageviewer.cpp:307
 #, kde-format
 msgid "&Details:"
-msgstr "&Informācija:"
+msgstr "&Sīkāka informācija:"
 
 #: widgets/messageviewer.cpp:310
-#, fuzzy, kde-format
-#| msgid "Invitation"
+#, kde-format
 msgctxt "@info:status"
 msgid "Invitation is broken"
-msgstr "Uzaicinājums"
+msgstr "Uzaicinājums ir bojāts"
 
 #: widgets/messageviewer.cpp:320
 #, kde-format
@@ -559,19 +547,15 @@ msgid "Encapsulated email"
 msgstr "Iekapsulēta vēstule"
 
 #: widgets/messageviewer.cpp:329 widgets/messageviewer.cpp:331
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Subject:"
+#, kde-format
 msgid "Subject:"
 msgstr "Temats:"
 
 #: widgets/messageviewer.cpp:329
-#, fuzzy, kde-format
-#| msgctxt "window title if email subject is empty"
-#| msgid "(No Subject)"
+#, kde-format
 msgctxt "Email has no subject"
 msgid "No subject"
-msgstr "(Bez temata)"
+msgstr "Nav temata"
 
 #: widgets/messageviewer.cpp:336 widgets/messageviewer.cpp:339
 #, kde-format
@@ -579,9 +563,7 @@ msgid "From:"
 msgstr "No:"
 
 #: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:400
-#, fuzzy, kde-format
-#| msgctxt "Displayed when a CC, FROM or TO field in an email is empty"
-#| msgid "Unknown"
+#, kde-format
 msgctxt "@info:status missing 'From:', i.e. an unknown author"
 msgid "Unknown"
 msgstr "Nezināms"
@@ -604,12 +586,12 @@ msgstr "&No:"
 #: widgets/messageviewer.cpp:403
 #, kde-format
 msgid "&Sender:"
-msgstr "&Nosūtītājs:"
+msgstr "&Sūtītājs:"
 
 #: widgets/messageviewer.cpp:406
 #, kde-format
 msgid "&To:"
-msgstr "&Uz:"
+msgstr "&Kam:"
 
 #: widgets/messageviewer.cpp:409
 #, kde-format
@@ -681,18 +663,16 @@ msgid "(No Subject)"
 msgstr "(Bez temata)"
 
 #: widgets/messageviewerbase_p.cpp:163
-#, fuzzy, kde-format
-#| msgctxt "@action:button Next email"
-#| msgid "Next Message"
+#, kde-format
 msgctxt "@title:window if there's no email to display"
 msgid "(No Message)"
-msgstr "Nākamā vēstule"
+msgstr "(Nav vēstules)"
 
 #: widgets/messageviewerbase_p.cpp:178
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No messages to display."
-msgstr ""
+msgstr "Nav vēstuļu, ko parādīt."
 
 #: widgets/messageviewerbase_p.cpp:180
 #, kde-kuit-format
@@ -701,36 +681,32 @@ msgid ""
 "Unable to read the file <filename>%1</filename>, or the file doesn't contain "
 "any messages."
 msgstr ""
+"Neizdevās nolasīt datni <filename>%1</filename>, vai arī datnē nav nevienas "
+"vēstules."
 
 #: widgets/messageviewerbase_p.cpp:247
-#, fuzzy, kde-format
-#| msgid "File %1 could not be created."
+#, kde-format
 msgctxt "@info"
 msgid "File %1 could not be created."
-msgstr "Datni „%1“ nevar izveidot."
+msgstr "Datni %1 neizdevās izveidot."
 
 #: widgets/messageviewerbase_p.cpp:247 widgets/messageviewerbase_p.cpp:253
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Error saving message"
+#, kde-format
 msgctxt "@title:window"
 msgid "Error Saving Message"
 msgstr "Kļūda, saglabājot vēstuli"
 
 #: widgets/messageviewerbase_p.cpp:253
-#, fuzzy, kde-format
-#| msgid "File %1 could not be created."
+#, kde-format
 msgctxt "@info"
 msgid "File %1 could not be written."
-msgstr "Datni „%1“ nevar izveidot."
+msgstr "Datnē %1 neizdevās ierakstīt."
 
 #: widgets/messageviewerbase_p.cpp:267 widgets/messageviewerbase_p.cpp:301
-#, fuzzy, kde-format
-#| msgctxt "@action:button Next email"
-#| msgid "Next Message"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Message"
-msgstr "Nākamā vēstule"
+msgstr "Saglabāt vēstuli"
 
 #: widgets/messageviewerbase_p.cpp:269 widgets/messageviewerbase_p.cpp:303
 #, kde-format
@@ -742,7 +718,7 @@ msgstr "E-pasta datnes (*.eml *.mbox *.mime)"
 #, kde-format
 msgctxt "@info"
 msgid "The message doesn't seem to be encrypted. Saving the original message."
-msgstr ""
+msgstr "Šķiet, ka vēstule nav šifrēta. Tiek saglabāta sākotnējā vēstule."
 
 #: widgets/messageviewerbase_p.cpp:291
 #, kde-format
@@ -751,20 +727,20 @@ msgid ""
 "Some parts of the message could not be decrypted. Save partially decrypted "
 "message?"
 msgstr ""
+"Dažas vēstules daļas neizdevās atšifrēt. Vai saglabāt daļēji atšifrētu "
+"vēstuli?"
 
 #: widgets/messageviewerbase_p.cpp:292
 #, kde-format
 msgctxt "@title:window"
 msgid "Decryption failed"
-msgstr ""
+msgstr "Atšifrēšana neizdevās"
 
 #: widgets/messageviewerbase_p.cpp:301
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Decrypted File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Decrypted Message"
-msgstr "Saglabāt atšifrētu datni"
+msgstr "Saglabāt atšifrētu vēstuli"
 
 #: widgets/messageviewerbase_p.cpp:315
 #, kde-format
@@ -788,7 +764,7 @@ msgstr "&Datne"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&View"
-msgstr ""
+msgstr "&Skats"
 
 #: widgets/messageviewerdialog.cpp:54
 #, kde-format
