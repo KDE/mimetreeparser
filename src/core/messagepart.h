@@ -503,7 +503,8 @@ public:
         Html, ///< A HTML message, non-multipart
         MultipartPlain, ///< A multipart/alternative message, the plain text part is currently displayed
         MultipartHtml, ///< A multipart/altervative message, the HTML part is currently displayed
-        MultipartIcal ///< A multipart/altervative message, the ICal part is currently displayed
+        MultipartIcal, ///< A multipart/altervative message, the ICal part is currently displayed
+        MultipartMarkdown ///< A multipart/alternative message, the Markdown part is currently displayed
     };
 
     /*!

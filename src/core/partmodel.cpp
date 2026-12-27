@@ -18,6 +18,7 @@
 #include <QGpgME/Protocol>
 #include <QRegularExpression>
 #include <QStringLiteral>
+#include <QTextCursor>
 #include <QTextDocument>
 
 #include <gpgme++/verificationresult.h>
@@ -115,8 +116,8 @@ public:
 
     [[nodiscard]] QList<QByteArray> preferredTypes() const
     {
-        return showHtml ? QList<QByteArray>{"text/calendar"_ba, "text/html"_ba, "text/plain"_ba}
-                        : QList<QByteArray>{"text/calendar"_ba, "text/plain"_ba, "text/html"_ba};
+        return showHtml ? QList<QByteArray>{"text/calendar"_ba, "text/html"_ba, "text/markdown"_ba, "text/plain"_ba}
+                        : QList<QByteArray>{"text/calendar"_ba, "text/plain"_ba, "text/markdown"_ba, "text/html"_ba};
     }
 
     // Recursively find encapsulated messages
@@ -162,6 +163,24 @@ public:
 
         if (auto node = messagePart->node(); node && mMimeTypeCache[messagePart] == "text/calendar"_ba) {
             return node->decodedBody();
+        }
+
+        if (mMimeTypeCache[messagePart] == "text/markdown"_ba) {
+            QTextDocument document;
+            const auto features = QTextDocument::MarkdownFeatures{QTextDocument::MarkdownDialectGitHub, QTextDocument::MarkdownNoHTML};
+            document.setMarkdown(messagePart->text(), features);
+
+            // The rich-text viewers do not provide the HTML viewer's image loading controls.
+            const QString imageMarker(QChar::ObjectReplacementCharacter);
+            auto image = document.find(imageMarker);
+            while (!image.isNull()) {
+                const auto format = image.charFormat();
+                if (format.isImageFormat()) {
+                    image.insertText(format.stringProperty(QTextFormat::ImageAltText), QTextCharFormat{});
+                }
+                image = document.find(imageMarker, image);
+            }
+            return document.toHtml();
         }
 
         return preprocessPlaintext(messagePart->text());

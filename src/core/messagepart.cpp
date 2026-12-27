@@ -491,6 +491,12 @@ AlternativeMessagePart::AlternativeMessagePart(ObjectTreeParser *otp, KMime::Con
         appendSubPart(sub);
     }
 
+    if (auto dataMarkdown = findTypeInDirectChildren(mNode, "text/markdown")) {
+        auto sub = QSharedPointer<MimeMessagePart>(new MimeMessagePart(mOtp, dataMarkdown, true));
+        mChildParts[MultipartMarkdown] = sub;
+        appendSubPart(sub);
+    }
+
     if (auto dataHtml = findTypeInDirectChildren(mNode, "text/html")) {
         auto sub = QSharedPointer<MimeMessagePart>(new MimeMessagePart(mOtp, dataHtml, true));
         mChildParts[MultipartHtml] = sub;
@@ -536,6 +542,7 @@ QSharedPointer<MessagePart> AlternativeMessagePart::preferredPart(const QList<QB
         {"text/plain"_ba, MultipartPlain},
         {"text/html"_ba, MultipartHtml},
         {"text/calendar"_ba, MultipartIcal},
+        {"text/markdown"_ba, MultipartMarkdown},
     };
     for (const auto &type : preferredTypes) {
         const auto mode = modes.constFind(type);

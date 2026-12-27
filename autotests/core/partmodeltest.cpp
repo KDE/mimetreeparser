@@ -108,6 +108,39 @@ private Q_SLOTS:
         QVERIFY(encapsulatedPart);
         QCOMPARE(encapsulatedPart->subject(), QStringLiteral("OpenPGP signed and encrypted"));
     }
+
+    void testMarkdown()
+    {
+        auto message = std::make_shared<KMime::Message>();
+        message->setContent(
+            "MIME-Version: 1.0\n"
+            "Content-Type: multipart/alternative; boundary=example\n\n"
+            "--example\nContent-Type: text/plain\n\nPlain fallback\n"
+            "--example\nContent-Type: text/markdown; charset=UTF-8\n\n"
+            "# Release notes\n\n**Important**\n\n"
+            "![Diagram](https://example.org/diagram.png)\n\n"
+            "<img src=\"https://example.org/raw.png\">\n"
+            "--example--\n"_ba);
+        message->parse();
+
+        MessageParser parser;
+        parser.setMessage(message);
+        auto model = parser.parts();
+        model->setShowHtml(false);
+        QCOMPARE(model->rowCount(), 1);
+        QVERIFY(model->index(0, 0).data(PartModel::ContentRole).toString().contains("Plain fallback"_L1));
+
+        model->setShowHtml(true);
+        QCOMPARE(model->rowCount(), 1);
+        const auto index = model->index(0, 0);
+        QCOMPARE(index.data(PartModel::TypeRole).value<PartModel::Types>(), PartModel::Types::Plain);
+        const auto html = index.data(PartModel::ContentRole).toString();
+        QVERIFY(html.contains("<h1"_L1));
+        QVERIFY(html.contains("Release notes"_L1));
+        QVERIFY(html.contains("font-weight:700"_L1));
+        QVERIFY(html.contains("Diagram"_L1));
+        QVERIFY(!html.contains("<img"_L1));
+    }
 };
 
 QTEST_MAIN(PartModelTest)
