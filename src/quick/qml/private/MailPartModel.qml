@@ -21,9 +21,13 @@ DelegateModel {
     delegate: RowLayout {
         id: partDelegate
 
+        required property int index
         required property int type
         required property string content
         required property bool isEmbedded
+        // Only set for encapsulated messages
+        required property var sender
+        required property var date
 
         required property var encryptionInfo
         required property var signatureInfo
@@ -132,10 +136,11 @@ DelegateModel {
                             break;
                         case PartModel.Encapsulated:
                             partLoader.setSource("MailPart.qml", {
-                                rootIndex: root.modelIndex(index),
+                                rootIndex: root.modelIndex(partDelegate.index),
                                 model: root.model,
-                                sender: model.sender,
-                                date: model.date,
+                                urlHandler: root.urlHandler,
+                                sender: partDelegate.sender,
+                                date: partDelegate.date,
                             })
                             break;
                         case PartModel.Ical:
