@@ -31,6 +31,8 @@ Item {
         textFormat: TextEdit.RichText
         wrapMode: TextEdit.Wrap
         padding: 0
+        leftPadding: 0
+        rightPadding: 0
 
         anchors {
             left: parent.left

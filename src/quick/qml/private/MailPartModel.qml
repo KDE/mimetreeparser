@@ -84,7 +84,7 @@ DelegateModel {
         ColumnLayout {
             spacing: Kirigami.Units.smallSpacing
 
-            Layout.leftMargin: partDelegate.type === PartModel.Ical ? 0 : Kirigami.Units.gridUnit - (sidebar.visible ? Kirigami.Units.largeSpacing : 0) - Kirigami.Units.largeSpacing
+            Layout.leftMargin: partDelegate.type === PartModel.Ical ? 0 : Kirigami.Units.gridUnit - (sidebar.visible ? Kirigami.Units.largeSpacing * 2 : 0)
             Layout.rightMargin: partDelegate.type === PartModel.Ical ? 0 : Kirigami.Units.gridUnit
 
             Banner {
