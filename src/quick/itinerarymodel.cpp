@@ -21,6 +21,7 @@
 #include <KIO/ApplicationLauncherJob>
 #endif
 
+using namespace std::chrono_literals;
 using namespace Qt::StringLiterals;
 
 namespace
@@ -122,6 +123,9 @@ ItineraryModel::ItineraryModel(QObject *parent)
     : QAbstractListModel(parent)
     , m_temporary(new QTemporaryFile(QDir::tempPath() + QLatin1Char('/') + QCoreApplication::applicationName() + QLatin1String(".XXXXXX.eml"), this))
 {
+    m_loadTimer.setSingleShot(true);
+    m_loadTimer.setInterval(300ms);
+    connect(&m_loadTimer, &QTimer::timeout, this, &ItineraryModel::loadData);
 }
 
 QVariant ItineraryModel::data(const QModelIndex &index, int role) const
@@ -313,6 +317,14 @@ void ItineraryModel::setMessage(const std::shared_ptr<KMime::Message> &message)
         return;
     }
     m_message = message;
+    m_loadTimer.stop();
+    if (m_process) {
+        // Nobody needs its result anymore
+        m_process->disconnect(this);
+        connect(m_process, &QProcess::finished, m_process, &QObject::deleteLater);
+        m_process->kill();
+        m_process.clear();
+    }
     Q_EMIT messageChanged();
 
     beginResetModel();
@@ -330,12 +342,13 @@ void ItineraryModel::setMessage(const std::shared_ptr<KMime::Message> &message)
     }
     m_path = m_temporary->fileName();
     Q_EMIT pathChanged();
-    loadData();
+    m_loadTimer.start();
 }
 
 void ItineraryModel::loadData()
 {
     auto process = new QProcess(this);
+    m_process = process;
     connect(process, &QProcess::finished, this, [this, process, message = m_message]() {
         if (message == m_message) {
             const auto data = process->readAllStandardOutput();
