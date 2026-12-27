@@ -7,8 +7,10 @@
 #include <QAbstractListModel>
 #include <QJsonArray>
 #include <QPointer>
+#include <QProcess>
 #include <QQmlEngine>
 #include <QString>
+#include <QTimer>
 
 class QTemporaryFile;
 
@@ -74,4 +76,8 @@ private:
     std::shared_ptr<KMime::Message> m_message;
     bool saveMessage();
     void loadData();
+
+    // Delays the extraction, so that it doesn't run for messages that are only passed by
+    QTimer m_loadTimer;
+    QPointer<QProcess> m_process;
 };
