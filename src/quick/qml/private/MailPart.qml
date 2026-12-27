@@ -14,9 +14,10 @@ Item {
     property alias model: visualModel.model
     property alias searchString: visualModel.searchString
     property alias autoLoadImages: visualModel.autoLoadImages
+    required property var urlHandler
     property variant sender
     property variant date
-    height: childrenRect.height
+    readonly property real contentHeight: childrenRect.height
 
     Rectangle {
         id: border
@@ -53,6 +54,7 @@ Item {
         }
         model: MailPartModel {
             id: visualModel
+            urlHandler: root.urlHandler
         }
         spacing: 7
         height: contentHeight
