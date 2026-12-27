@@ -74,6 +74,8 @@ ecm_target_qml_sources(mimetreeparser_plugin PRIVATE
         qml/private/Banner.qml
         qml/private/ErrorPart.qml
         qml/private/HtmlPart.qml
+        qml/private/HtmlView.qml
+        qml/private/HtmlViewPool.qml
         qml/private/ICalPart.qml
         qml/private/MailPart.qml
         qml/private/MailPartModel.qml

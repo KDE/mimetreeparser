@@ -47,6 +47,13 @@ ListView {
         model: messageParser.parts
         icalCustomComponent: root.icalCustomComponent
         urlHandler: urlHandler
+        viewPool: htmlViewPool
+    }
+
+    HtmlViewPool {
+        id: htmlViewPool
+        parent: root
+        width: root.width
     }
 
     Binding {

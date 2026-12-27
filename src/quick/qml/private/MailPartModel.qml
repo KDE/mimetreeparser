@@ -17,6 +17,7 @@ DelegateModel {
     property int padding: Kirigami.Units.largeSpacing
     property url icalCustomComponent
     required property var urlHandler
+    required property HtmlViewPool viewPool
 
     delegate: RowLayout {
         id: partDelegate
@@ -126,6 +127,7 @@ DelegateModel {
                             break
                         case PartModel.Html:
                             partLoader.setSource("HtmlPart.qml", {
+                                viewPool: root.viewPool,
                                 content: partDelegate.content,
                             })
                             break;
@@ -139,6 +141,7 @@ DelegateModel {
                                 rootIndex: root.modelIndex(partDelegate.index),
                                 model: root.model,
                                 urlHandler: root.urlHandler,
+                                viewPool: root.viewPool,
                                 sender: partDelegate.sender,
                                 date: partDelegate.date,
                             })

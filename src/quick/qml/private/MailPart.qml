@@ -15,6 +15,7 @@ Item {
     property alias searchString: visualModel.searchString
     property alias autoLoadImages: visualModel.autoLoadImages
     required property var urlHandler
+    required property HtmlViewPool viewPool
     property variant sender
     property variant date
     readonly property real contentHeight: childrenRect.height
@@ -55,6 +56,7 @@ Item {
         model: MailPartModel {
             id: visualModel
             urlHandler: root.urlHandler
+            viewPool: root.viewPool
         }
         spacing: 7
         height: contentHeight
