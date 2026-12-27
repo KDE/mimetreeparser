@@ -113,7 +113,7 @@ ItineraryReservationComponent {
                     case "BusReservation":
                         return i18nc("@label bus platform", "Platform %1", stop.platform);
                     case "FlightReservation":
-                        return i18nc("@label airport platform", "Platform %1", stop.platform);
+                        return i18nc("@label airport gate", "Gate %1", stop.platform);
                     case "TrainReservation":
                         return i18nc("@label train platform", "Platform %1", stop.platform);
                     default:
