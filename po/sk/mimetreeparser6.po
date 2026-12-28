@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 07:03+0000\n"
+"POT-Creation-Date: 2026-12-27 19:47+0000\n"
 "PO-Revision-Date: 2023-12-09 09:03+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -202,19 +202,19 @@ msgctxt "Separator"
 msgid " - "
 msgstr " - "
 
-#: quick/itinerarymodel.cpp:142
+#: quick/itinerarymodel.cpp:146
 #, kde-format
 msgctxt "@title:group"
 msgid "Train"
 msgstr "Vlaky"
 
-#: quick/itinerarymodel.cpp:146
+#: quick/itinerarymodel.cpp:150
 #, kde-format
 msgctxt "@title:group"
 msgid "Bus"
 msgstr "Autobus"
 
-#: quick/itinerarymodel.cpp:150
+#: quick/itinerarymodel.cpp:154
 #, kde-format
 msgctxt "@title:group"
 msgid "Ferry"
@@ -311,9 +311,9 @@ msgstr "Nástupište %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
 #, kde-format
-msgctxt "@label airport platform"
-msgid "Platform %1"
-msgstr "Nástupište %1"
+msgctxt "@label airport gate"
+msgid "Gate %1"
+msgstr ""
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
@@ -439,7 +439,7 @@ msgstr "Vyskytla sa chyba: %1"
 msgid "This mail contains an invitation"
 msgstr "Tento e-mail obsahuje pozvánku"
 
-#: quick/qml/private/MailPart.qml:42
+#: quick/qml/private/MailPart.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "sent by %1 on %2"
@@ -774,6 +774,10 @@ msgstr "&Ovládanie"
 msgctxt "@action:inmenu"
 msgid "&Message"
 msgstr "Nasledujúca správa"
+
+#~ msgctxt "@label airport platform"
+#~ msgid "Platform %1"
+#~ msgstr "Nástupište %1"
 
 #~ msgid "Pl. %1"
 #~ msgstr "Pl. %1"

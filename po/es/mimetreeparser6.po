@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mimetreeparser6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 07:03+0000\n"
+"POT-Creation-Date: 2026-12-27 19:47+0000\n"
 "PO-Revision-Date: 2026-12-01 22:11+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -205,19 +205,19 @@ msgctxt "Separator"
 msgid " - "
 msgstr " - "
 
-#: quick/itinerarymodel.cpp:142
+#: quick/itinerarymodel.cpp:146
 #, kde-format
 msgctxt "@title:group"
 msgid "Train"
 msgstr "Tren"
 
-#: quick/itinerarymodel.cpp:146
+#: quick/itinerarymodel.cpp:150
 #, kde-format
 msgctxt "@title:group"
 msgid "Bus"
 msgstr "Autobús"
 
-#: quick/itinerarymodel.cpp:150
+#: quick/itinerarymodel.cpp:154
 #, kde-format
 msgctxt "@title:group"
 msgid "Ferry"
@@ -313,9 +313,9 @@ msgstr "Dársena %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:116
 #, kde-format
-msgctxt "@label airport platform"
-msgid "Platform %1"
-msgstr "Puerta %1"
+msgctxt "@label airport gate"
+msgid "Gate %1"
+msgstr ""
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
@@ -441,7 +441,7 @@ msgstr "Ha ocurrido un error: %1"
 msgid "This mail contains an invitation"
 msgstr "Este mensaje contiene una invitación"
 
-#: quick/qml/private/MailPart.qml:42
+#: quick/qml/private/MailPart.qml:43
 #, kde-format
 msgctxt "@info"
 msgid "sent by %1 on %2"
@@ -776,3 +776,7 @@ msgstr "&Navegación"
 msgctxt "@action:inmenu"
 msgid "&Message"
 msgstr "&Mensaje"
+
+#~ msgctxt "@label airport platform"
+#~ msgid "Platform %1"
+#~ msgstr "Puerta %1"
