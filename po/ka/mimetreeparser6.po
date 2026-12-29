@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 19:47+0000\n"
-"PO-Revision-Date: 2026-12-03 05:31+0100\n"
+"PO-Revision-Date: 2026-12-28 06:53+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -312,7 +312,7 @@ msgstr "პლატფორმა %1"
 #, kde-format
 msgctxt "@label airport gate"
 msgid "Gate %1"
-msgstr ""
+msgstr "გეითი: %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
