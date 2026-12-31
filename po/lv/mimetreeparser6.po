@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 19:47+0000\n"
-"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -316,7 +316,7 @@ msgstr "%1. platforma"
 #, kde-format
 msgctxt "@label airport gate"
 msgid "Gate %1"
-msgstr ""
+msgstr "%1. vārti"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
@@ -783,9 +783,6 @@ msgstr "&Vēstule"
 #~ msgstr "%1. izeja"
 
 #, fuzzy
-#~| msgid ""
-#~| "This message is VS-NfD compliant encrypted but you don't have a matching "
-#~| "secret key."
 #~ msgid ""
 #~ "This message is VS-NfD compliant encrypted but you do not have a matching "
 #~ "secret key."
@@ -807,15 +804,11 @@ msgstr "&Vēstule"
 #~ msgstr "Šī vēstule ir šifrēta saņēmējiem:"
 
 #, fuzzy
-#~| msgctxt "Displayed when a CC, FROM or TO field in an email is empty"
-#~| msgid "Unknown"
 #~ msgctxt "@status missing from:, an unknown author"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
 
 #, fuzzy
-#~| msgctxt "Displayed when a CC, FROM or TO field in an email is empty"
-#~| msgid "Unknown"
 #~ msgctxt "@status missing from:, an unknown author"
 #~ msgid "<i>Unknown</i>"
 #~ msgstr "Nezināms"
@@ -833,8 +826,6 @@ msgstr "&Vēstule"
 #~ msgstr "EML datne (*.eml);;MBOX datne (*.mbox);;MIME datne (*.mime)"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "You cannot decrypt this message."
 #~ msgctxt "@info"
 #~ msgid "Failed to decrypt the message: %1"
 #~ msgstr "Nevarat atšifrēt šo vēstuli."
