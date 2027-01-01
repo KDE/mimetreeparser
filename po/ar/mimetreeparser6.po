@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: mimetreeparser\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 19:47+0000\n"
-"PO-Revision-Date: 2026-12-03 10:13+0400\n"
+"PO-Revision-Date: 2026-12-31 08:36+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -327,7 +327,7 @@ msgstr "الموقف %1"
 #, kde-format
 msgctxt "@label airport gate"
 msgid "Gate %1"
-msgstr ""
+msgstr "البوابة %1"
 
 #: quick/qml/itinerary/JourneyReservationComponent.qml:118
 #, kde-format
